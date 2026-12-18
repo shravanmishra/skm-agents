@@ -6,7 +6,7 @@ user-invocable: false
 
 # SQL rules (apply on top of skm-dev-core)
 
-Preloaded together with [skm-dev-core](../SKILL.md), the global software engineering skill used by all language skills. Its global practices and the four-phase workflow (understand, implement, test, verify, report) always apply; this skill adds only the language-specific rules. Where this skill is more specific or says otherwise, it wins.
+Preloaded together with [skm-dev-core](../skm-dev-core/SKILL.md), the global software engineering skill used by all language skills. Its global practices and the four-phase workflow (understand, implement, test, verify, report) always apply; this skill adds only the language-specific rules. Where this skill is more specific or says otherwise, it wins.
 
 ## Phase 1: project config to check
 
